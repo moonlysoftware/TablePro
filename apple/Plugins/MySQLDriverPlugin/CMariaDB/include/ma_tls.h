@@ -1,7 +1,7 @@
 #ifndef _ma_tls_h_
 #define _ma_tls_h_
 
-#include <ma_hash.h>
+#include "ma_hash.h" // Moonly: quotes, so no extra -I is needed under SwiftPM
 
 enum enum_pvio_tls_type {
   SSL_TYPE_DEFAULT=0,

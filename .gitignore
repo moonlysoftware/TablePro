@@ -50,3 +50,6 @@ __pycache__/
 .analysis/
 .docs/
 /plans/reports
+
+# Moonly: SwiftPM output of the root Package.swift
+/.build/
