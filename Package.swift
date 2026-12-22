@@ -31,7 +31,8 @@ let package = Package(
     ],
     // Pinned to the versions TablePro resolves (its Package.resolved files).
     dependencies: [
-        .package(url: "https://github.com/ChimeHQ/SwiftTreeSitter.git", exact: "0.25.0"),
+        // 0.25.0, by commit: upstream moved to tree-sitter/swift-tree-sitter and removed that tag.
+        .package(url: "https://github.com/ChimeHQ/SwiftTreeSitter.git", revision: "08ef81eb8620617b55b08868126707ad72bf754f"),
         .package(url: "https://github.com/ChimeHQ/TextStory", exact: "0.9.2"),
         .package(url: "https://github.com/ChimeHQ/TextFormation", exact: "0.9.0"),
         .package(url: "https://github.com/apple/swift-collections.git", exact: "1.6.0"),
